@@ -1,0 +1,81 @@
+location,continent,reported_deaths_per_million,excess_deaths_per_million,excess_to_reported_ratio,gap_class,rank_reported,rank_excess,places_moved_up,excess_deaths,reported_deaths
+Bulgaria,Europe,5608.0,10166.0,1.81,excess up to 2x reported,1,1,0,68945.0,38036.0
+Russia,Europe,2718.0,8750.0,3.22,excess 2x to 5x reported,26,2,24,1266189.0,393383.0
+Serbia,Europe,2546.0,8464.0,3.32,excess 2x to 5x reported,28,3,25,61125.0,17495.0
+Lithuania,Europe,3443.0,8358.0,2.43,excess 2x to 5x reported,12,4,8,22985.0,9469.0
+Armenia,Asia,3132.0,8042.0,2.57,excess 2x to 5x reported,19,5,14,22360.0,8708.0
+North Macedonia,Europe,4717.0,7958.0,1.69,excess up to 2x reported,4,6,-2,16660.0,9876.0
+Bosnia and Herzegovina,Europe,5017.0,7126.0,1.42,excess up to 2x reported,2,7,-5,23043.0,16222.0
+Georgia,Asia,4513.0,6951.0,1.54,excess up to 2x reported,5,8,-3,26028.0,16898.0
+Romania,Europe,3425.0,5864.0,1.71,excess up to 2x reported,13,9,4,115287.0,67341.0
+Croatia,Europe,4346.0,5692.0,1.31,excess up to 2x reported,6,10,-4,22941.0,17515.0
+Albania,Europe,1265.0,5584.0,4.41,excess 2x to 5x reported,50,11,39,15872.0,3596.0
+Moldova,Europe,3645.0,5554.0,1.52,excess up to 2x reported,11,12,-1,18179.0,11929.0
+Mexico,North America,2599.0,5407.0,2.08,excess 2x to 5x reported,27,13,14,689407.0,331322.0
+Latvia,Europe,3788.0,5395.0,1.42,excess up to 2x reported,9,14,-5,9985.0,7011.0
+Slovakia,Europe,3686.0,5344.0,1.45,excess up to 2x reported,10,15,-5,30157.0,20803.0
+Cuba,North America,761.0,5055.0,6.64,excess more than 5x reported,61,16,45,56679.0,8530.0
+South Africa,Africa,1712.0,4672.0,2.73,excess 2x to 5x reported,41,17,24,279823.0,102568.0
+Poland,Europe,2972.0,4447.0,1.5,excess up to 2x reported,21,18,3,177246.0,118475.0
+Czechia,Europe,4012.0,4401.0,1.1,excess up to 2x reported,8,19,-11,46182.0,42099.0
+Ecuador,South America,1996.0,4367.0,2.19,excess 2x to 5x reported,37,20,17,78603.0,35934.0
+Kazakhstan,Asia,982.0,4240.0,4.32,excess 2x to 5x reported,57,21,36,82248.0,19057.0
+Hungary,Europe,4860.0,4209.0,0.87,reported >= excess,3,22,-19,41955.0,48439.0
+Argentina,South America,2859.0,4094.0,1.43,excess up to 2x reported,23,23,0,186306.0,130124.0
+Italy,Europe,3120.0,4042.0,1.3,excess up to 2x reported,20,24,-4,238658.0,184168.0
+Paraguay,South America,2900.0,4040.0,1.39,excess up to 2x reported,22,25,-3,27391.0,19666.0
+Azerbaijan,Asia,966.0,3777.0,3.91,excess 2x to 5x reported,58,26,32,39127.0,10006.0
+Brazil,South America,3217.0,3767.0,1.17,excess up to 2x reported,15,27,-12,810996.0,692743.0
+United States,North America,3192.0,3759.0,1.18,excess up to 2x reported,17,28,-11,1271569.0,1079976.0
+Colombia,South America,2739.0,3686.0,1.35,excess up to 2x reported,25,29,-4,191203.0,142076.0
+Greece,Europe,3368.0,3677.0,1.09,excess up to 2x reported,14,30,-16,38183.0,34976.0
+Estonia,Europe,2056.0,3297.0,1.6,excess up to 2x reported,36,31,5,4372.0,2727.0
+Kosovo,Europe,1791.0,3184.0,1.78,excess up to 2x reported,39,32,7,5285.0,3192.0
+Chile,South America,3214.0,3082.0,0.96,reported >= excess,16,33,-17,60413.0,63012.0
+Egypt,Africa,223.0,2995.0,13.4,excess more than 5x reported,73,34,39,332417.0,24802.0
+Portugal,Europe,2509.0,2965.0,1.18,excess up to 2x reported,29,35,-6,30455.0,25773.0
+Algeria,Africa,153.0,2953.0,19.27,excess more than 5x reported,75,36,39,132580.0,6881.0
+Guatemala,North America,1120.0,2938.0,2.62,excess 2x to 5x reported,54,37,17,52420.0,19990.0
+Spain,Europe,2501.0,2907.0,1.16,excess up to 2x reported,30,38,-8,138252.0,118943.0
+Puerto Rico,North America,1704.0,2873.0,1.69,excess up to 2x reported,42,39,3,9345.0,5541.0
+Slovenia,Europe,4152.0,2868.0,0.69,reported >= excess,7,40,-33,6080.0,8801.0
+United Kingdom,Europe,3190.0,2704.0,0.85,reported >= excess,18,41,-23,182533.0,215345.0
+Turkey,Asia,1188.0,2702.0,2.27,excess 2x to 5x reported,53,42,11,230571.0,101419.0
+Nicaragua,North America,35.0,2574.0,73.0,excess more than 5x reported,76,43,33,17885.0,245.0
+Austria,Europe,2413.0,2567.0,1.06,excess up to 2x reported,31,44,-13,22952.0,21571.0
+Tunisia,Africa,2370.0,2503.0,1.06,excess up to 2x reported,33,45,-12,30925.0,29279.0
+Belgium,Europe,2852.0,2335.0,0.82,reported >= excess,24,46,-22,27211.0,33240.0
+Netherlands,Europe,1308.0,2330.0,1.78,excess up to 2x reported,47,47,0,40922.0,22976.0
+Philippines,Asia,565.0,2245.0,3.98,excess 2x to 5x reported,66,48,18,259469.0,65262.0
+Hong Kong,Asia,,2212.0,,no reported deaths,79,49,30,16562.0,
+Germany,Europe,1988.0,2180.0,1.1,excess up to 2x reported,38,50,-12,181735.0,165738.0
+Kyrgyzstan,Asia,154.0,2133.0,13.81,excess more than 5x reported,74,51,23,14140.0,1024.0
+Uruguay,South America,2209.0,2126.0,0.96,reported >= excess,34,52,-18,7277.0,7562.0
+Thailand,Asia,469.0,2083.0,4.44,excess 2x to 5x reported,67,53,14,149334.0,33654.0
+Switzerland,Europe,1586.0,1964.0,1.24,excess up to 2x reported,44,54,-10,17164.0,13865.0
+Finland,Europe,1570.0,1876.0,1.2,excess up to 2x reported,45,55,-10,10395.0,8698.0
+France,Europe,2384.0,1839.0,0.77,reported >= excess,32,56,-24,118846.0,161667.0
+Jamaica,North America,1225.0,1741.0,1.42,excess up to 2x reported,52,57,-5,4922.0,3463.0
+Kuwait,Asia,602.0,1602.0,2.66,excess 2x to 5x reported,65,58,7,6839.0,2570.0
+Costa Rica,North America,1751.0,1579.0,0.9,reported >= excess,40,59,-19,8183.0,9072.0
+Tajikistan,Asia,13.0,1522.0,121.2,excess more than 5x reported,78,60,18,15151.0,125.0
+Jordan,Asia,1251.0,1475.0,1.18,excess up to 2x reported,51,61,-10,16650.0,14122.0
+Ireland,Europe,1680.0,1475.0,0.88,reported >= excess,43,62,-19,7410.0,8437.0
+Mauritius,Africa,800.0,1460.0,1.83,excess up to 2x reported,60,63,-3,1897.0,1039.0
+Uzbekistan,Asia,29.0,1438.0,49.02,excess more than 5x reported,77,64,13,49802.0,1016.0
+Canada,North America,1268.0,1426.0,1.12,excess up to 2x reported,49,65,-16,54840.0,48752.0
+Sweden,Europe,2086.0,1390.0,0.67,reported >= excess,35,66,-31,14662.0,22003.0
+Israel,Asia,1273.0,1356.0,1.07,excess up to 2x reported,48,67,-19,12259.0,12026.0
+Malaysia,Asia,1085.0,1283.0,1.18,excess up to 2x reported,55,68,-13,43543.0,36835.0
+South Korea,Asia,615.0,1249.0,2.03,excess 2x to 5x reported,64,69,-5,64703.0,31882.0
+Norway,Europe,873.0,1116.0,1.28,excess up to 2x reported,59,70,-11,6063.0,4745.0
+Singapore,Asia,304.0,972.0,3.2,excess 2x to 5x reported,71,71,0,5810.0,1711.0
+Oman,Asia,1011.0,959.0,0.95,reported >= excess,56,72,-16,4387.0,4628.0
+Australia,Oceania,681.0,920.0,1.35,excess up to 2x reported,62,73,-11,24075.0,17816.0
+Japan,Asia,450.0,860.0,1.91,excess up to 2x reported,68,74,-6,106569.0,55813.0
+Taiwan,Asia,,831.0,,no reported deaths,79,75,4,19861.0,
+Dominican Republic,North America,390.0,732.0,1.88,excess up to 2x reported,70,76,-6,8221.0,4384.0
+Denmark,Europe,1311.0,675.0,0.51,reported >= excess,46,77,-31,3970.0,7712.0
+Qatar,Asia,254.0,519.0,2.04,excess 2x to 5x reported,72,78,-6,1399.0,685.0
+Mongolia,Asia,629.0,211.0,0.34,reported >= excess,63,79,-16,718.0,2136.0
+New Zealand,Oceania,441.0,-83.0,-0.19,reported >= excess,69,80,-11,-432.0,2288.0

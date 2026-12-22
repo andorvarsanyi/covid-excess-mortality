@@ -1,0 +1,10 @@
+# built database (rebuild with: python scripts/build_db.py)
+data/*.duckdb
+data/*.duckdb.wal
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

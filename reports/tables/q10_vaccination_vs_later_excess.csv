@@ -1,0 +1,6 @@
+coverage_quintile,countries,min_first_dose_pct,max_first_dose_pct,median_excess_pm_jul21_dec22,mean_excess_pm_jul21_dec22,median_excess_pm_before_jul21,median_pct_aged_65_plus,median_gdp_per_capita,countries_list
+1,16,1.5,11.4,1415.0,1690.0,1285.0,5.9,8827.0,"Paraguay, Tunisia, Thailand, Bosnia and Herzegovina, Taiwan, Kosovo, Philippines, Jamaica, South Africa, Uzbekistan, Guatemala, Georgia, Egypt, Armenia, Tajikistan, Kyrgyzstan"
+2,15,13.8,24.0,1566.0,1976.0,2581.0,10.9,18563.0,"Romania, Australia, Colombia, Jordan, Azerbaijan, Albania, Ecuador, Malaysia, Kazakhstan, Russia, North Macedonia, Oman, Bulgaria, New Zealand, Moldova"
+3,15,24.7,41.1,1658.0,2171.0,1612.0,14.7,23867.0,"Turkey, Slovenia, Serbia, Argentina, Mauritius, Croatia, Slovakia, Brazil, Latvia, Costa Rica, Hong Kong, South Korea, Japan, Cuba, Mexico"
+4,15,42.2,53.5,1355.0,1518.0,973.0,19.0,38606.0,"Austria, Ireland, Denmark, Portugal, Netherlands, France, Switzerland, Norway, Czechia, Greece, Sweden, Lithuania, Dominican Republic, Poland, Estonia"
+5,15,53.9,67.3,1184.0,1251.0,968.0,17.0,39753.0,"Canada, Uruguay, United Kingdom, Chile, Qatar, Belgium, Singapore, Israel, Mongolia, Italy, Finland, Germany, Hungary, United States, Spain"

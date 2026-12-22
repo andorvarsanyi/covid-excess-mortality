@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Build the database and run the data-quality checks
+        run: python scripts/build_db.py
+      - name: Run the SQL analysis (tables, charts, results.json)
+        run: python scripts/run_analysis.py
+      - name: Execute the notebook (writes the Python half of results.json)
+        run: jupyter nbconvert --to notebook --execute --output-dir /tmp notebooks/covid_excess_mortality.ipynb
+      - name: Tests (SQL unit tests, data quality, README numbers)
+        run: pytest -q

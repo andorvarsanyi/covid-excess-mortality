@@ -1,0 +1,137 @@
+location,continent,population,tutorial_pct_vaccinated,first_dose_pct,error_pp,diagnosis
+Cuba,North America,11212198,342.5,96.4,246.1,tutorial exceeds 100%
+Chile,South America,19603736,319.7,92.3,227.4,tutorial exceeds 100%
+Japan,Asia,123951696,309.2,84.5,224.8,tutorial exceeds 100%
+Hong Kong,Asia,7488863,278.3,92.4,185.9,tutorial exceeds 100%
+Belgium,Europe,11655923,269.9,79.5,190.4,tutorial exceeds 100%
+Peru,South America,34049588,268.5,89.8,178.7,tutorial exceeds 100%
+Canada,North America,38454328,265.8,90.3,175.4,tutorial exceeds 100%
+Uruguay,South America,3422796,262.0,88.0,174.0,tutorial exceeds 100%
+Singapore,Asia,5637022,261.3,91.5,169.7,tutorial exceeds 100%
+Argentina,South America,45510324,257.0,91.3,165.7,tutorial exceeds 100%
+South Korea,Asia,51815808,250.1,86.4,163.6,tutorial exceeds 100%
+Italy,Europe,59037472,244.9,86.3,158.7,tutorial exceeds 100%
+China,Asia,1425887360,239.0,91.9,147.1,tutorial exceeds 100%
+Australia,Oceania,26177410,238.6,84.9,153.7,tutorial exceeds 100%
+New Zealand,Oceania,5185289,237.7,83.0,154.7,tutorial exceeds 100%
+Germany,Europe,83369840,230.5,77.8,152.7,tutorial exceeds 100%
+France,Europe,67813000,227.8,80.6,147.2,tutorial exceeds 100%
+Norway,Europe,5434324,223.0,80.0,143.0,tutorial exceeds 100%
+United Kingdom,Europe,67508936,219.7,79.7,140.0,tutorial exceeds 100%
+Cambodia,Asia,16767851,217.6,91.3,126.2,tutorial exceeds 100%
+Taiwan,Asia,23893396,214.2,91.7,122.5,tutorial exceeds 100%
+Malaysia,Asia,33938216,214.1,82.9,131.2,tutorial exceeds 100%
+Brazil,South America,215313504,213.9,88.1,125.8,tutorial exceeds 100%
+United Arab Emirates,Asia,9441138,213.3,105.8,107.5,tutorial exceeds 100%
+Greece,Europe,10384972,207.3,76.4,130.8,tutorial exceeds 100%
+Qatar,Asia,2695131,203.2,105.8,97.3,tutorial exceeds 100%
+Ecuador,South America,18001002,201.6,85.2,116.4,tutorial exceeds 100%
+Bahrain,Asia,1472237,200.7,84.3,116.4,tutorial exceeds 100%
+United States,North America,338289856,200.0,79.9,120.2,tutorial exceeds 100%
+Israel,Asia,9449000,197.0,71.2,125.8,tutorial exceeds 100%
+Switzerland,Europe,8740471,193.4,69.8,123.6,tutorial exceeds 100%
+Czechia,Europe,10493990,181.5,66.5,114.9,tutorial exceeds 100%
+Thailand,Asia,71697024,177.5,79.5,98.0,tutorial exceeds 100%
+Turkey,Asia,85341248,175.6,67.9,107.8,tutorial exceeds 100%
+Ireland,Europe,5023108,170.8,81.9,88.9,tutorial exceeds 100%
+Lithuania,Europe,2750058,166.8,71.2,95.6,tutorial exceeds 100%
+Estonia,Europe,1326064,163.7,65.6,98.1,tutorial exceeds 100%
+Saudi Arabia,Asia,36408824,159.5,74.3,85.2,tutorial exceeds 100%
+Latvia,Europe,1850654,156.5,72.7,83.7,tutorial exceeds 100%
+Sri Lanka,Asia,21832150,153.9,78.5,75.3,tutorial exceeds 100%
+India,Asia,1417173120,149.0,72.5,76.5,tutorial exceeds 100%
+Vietnam,Asia,98186856,142.8,92.2,50.6,tutorial exceeds 100%
+Slovenia,Europe,2119843,140.6,59.7,80.9,tutorial exceeds 100%
+Spain,Europe,47558632,132.4,86.9,45.4,tutorial exceeds 100%
+Mongolia,Asia,3398373,129.9,66.9,63.0,tutorial exceeds 100%
+Dominican Republic,North America,11228821,124.9,65.6,59.3,tutorial exceeds 100%
+Indonesia,Asia,275501344,120.0,74.2,45.8,tutorial exceeds 100%
+Bolivia,South America,12224114,119.2,60.2,58.9,tutorial exceeds 100%
+Mexico,North America,127504120,118.2,76.2,42.0,tutorial exceeds 100%
+Russia,Europe,144713312,105.5,61.6,44.0,tutorial exceeds 100%
+Poland,Europe,39857144,104.2,57.4,46.8,tutorial exceeds 100%
+Azerbaijan,Asia,10358078,103.5,51.9,51.6,tutorial exceeds 100%
+Trinidad and Tobago,North America,1531043,98.8,49.2,49.6,within 5 pp or above
+Colombia,South America,51874028,96.9,82.9,14.0,within 5 pp or above
+Kazakhstan,Asia,19397998,96.2,56.0,40.2,within 5 pp or above
+Croatia,Europe,4030361,94.7,57.6,37.0,within 5 pp or above
+Lebanon,Asia,5489744,93.5,49.9,43.6,within 5 pp or above
+Romania,Europe,19659270,85.5,41.7,43.8,within 5 pp or above
+Hungary,Europe,9967304,83.0,64.4,18.6,within 5 pp or above
+Bangladesh,Asia,171186368,82.8,88.5,-5.7,tutorial undercounts (missing daily doses)
+Ukraine,Europe,39701744,79.5,41.0,38.5,within 5 pp or above
+El Salvador,North America,6336393,78.3,73.4,4.9,within 5 pp or above
+Guatemala,North America,17843914,75.6,50.1,25.6,within 5 pp or above
+Kosovo,Europe,1782115,74.7,50.9,23.8,within 5 pp or above
+Morocco,Africa,37457976,73.2,66.8,6.4,within 5 pp or above
+Tunisia,Africa,12356116,69.2,58.4,10.7,within 5 pp or above
+Bulgaria,Europe,6781955,66.7,31.8,34.9,within 5 pp or above
+Zimbabwe,Africa,16320539,66.2,39.4,26.7,within 5 pp or above
+Paraguay,South America,6780745,61.2,58.9,2.3,within 5 pp or above
+Pakistan,Asia,235824864,56.1,70.2,-14.1,tutorial undercounts (missing daily doses)
+Nepal,Asia,30547586,51.6,91.3,-39.7,tutorial undercounts (missing daily doses)
+Albania,Europe,2842318,49.9,47.5,2.4,within 5 pp or above
+Philippines,Asia,115559008,48.0,71.6,-23.6,tutorial undercounts (missing daily doses)
+Serbia,Europe,6871547,47.5,48.8,-1.3,within 5 pp or above
+North Macedonia,Europe,2093606,44.2,40.8,3.4,within 5 pp or above
+Kyrgyzstan,Asia,6630621,44.0,26.2,17.8,within 5 pp or above
+Uzbekistan,Asia,34627648,43.7,63.8,-20.1,tutorial undercounts (missing daily doses)
+Moldova,Europe,3272993,40.8,33.9,6.9,within 5 pp or above
+Georgia,Asia,3744385,38.9,44.2,-5.3,tutorial undercounts (missing daily doses)
+Jordan,Asia,11285875,37.9,42.7,-4.8,within 5 pp or above
+South Africa,Africa,59893884,33.4,40.4,-7.0,tutorial undercounts (missing daily doses)
+Palestine,Asia,5250076,31.3,38.3,-7.1,tutorial undercounts (missing daily doses)
+Laos,Asia,7529477,26.3,78.2,-51.9,tutorial undercounts (missing daily doses)
+Iran,Asia,88550568,23.3,73.6,-50.4,tutorial undercounts (missing daily doses)
+Finland,Europe,5540745,22.6,81.7,-59.0,tutorial undercounts (missing daily doses)
+Kenya,Africa,54027484,20.6,26.8,-6.3,tutorial undercounts (missing daily doses)
+Jamaica,North America,2827382,20.0,30.4,-10.4,tutorial undercounts (missing daily doses)
+Ethiopia,Africa,123379928,18.7,42.5,-23.9,tutorial undercounts (missing daily doses)
+Zambia,Africa,20017670,12.6,58.5,-45.9,tutorial undercounts (missing daily doses)
+Guinea,Africa,13859349,11.4,62.9,-51.4,tutorial undercounts (missing daily doses)
+Eswatini,Africa,1201680,9.2,43.8,-34.6,tutorial undercounts (missing daily doses)
+Namibia,Africa,2567024,9.1,24.5,-15.4,tutorial undercounts (missing daily doses)
+Cote d'Ivoire,Africa,28160548,8.1,48.2,-40.1,tutorial undercounts (missing daily doses)
+Rwanda,Africa,13776702,6.7,79.0,-72.3,tutorial undercounts (missing daily doses)
+Malawi,Africa,20405318,6.2,26.6,-20.5,tutorial undercounts (missing daily doses)
+Panama,North America,4408582,5.9,80.1,-74.3,tutorial undercounts (missing daily doses)
+Bosnia and Herzegovina,Europe,3233530,2.9,29.2,-26.3,tutorial undercounts (missing daily doses)
+Libya,Africa,6812344,2.9,34.0,-31.1,tutorial undercounts (missing daily doses)
+Mauritius,Africa,1299478,2.7,86.5,-83.8,tutorial undercounts (missing daily doses)
+Honduras,North America,10432858,2.2,63.2,-61.0,tutorial undercounts (missing daily doses)
+Egypt,Africa,110990096,1.9,51.3,-49.3,tutorial undercounts (missing daily doses)
+Senegal,Africa,17316452,1.9,15.5,-13.6,tutorial undercounts (missing daily doses)
+Uganda,Africa,47249588,1.5,42.4,-40.9,tutorial undercounts (missing daily doses)
+Nigeria,Africa,218541216,1.4,42.9,-41.5,tutorial undercounts (missing daily doses)
+Oman,Asia,4576300,1.4,71.7,-70.2,tutorial undercounts (missing daily doses)
+Tajikistan,Asia,9952789,1.3,53.5,-52.3,tutorial undercounts (missing daily doses)
+Djibouti,Africa,1120851,1.1,37.6,-36.5,tutorial undercounts (missing daily doses)
+Kuwait,Asia,4268886,0.9,81.0,-80.1,tutorial undercounts (missing daily doses)
+Mozambique,Africa,32969520,0.9,69.4,-68.5,tutorial undercounts (missing daily doses)
+Sweden,Europe,10549349,0.7,73.7,-73.0,tutorial undercounts (missing daily doses)
+East Timor,Asia,1341298,0.6,66.1,-65.5,tutorial undercounts (missing daily doses)
+Ghana,Africa,33475870,0.5,41.4,-40.9,tutorial undercounts (missing daily doses)
+Mauritania,Africa,4736146,0.5,44.4,-43.9,tutorial undercounts (missing daily doses)
+Syria,Asia,22125242,0.5,14.9,-14.4,tutorial undercounts (missing daily doses)
+Algeria,Africa,44903228,0.4,17.5,-17.1,tutorial undercounts (missing daily doses)
+Botswana,Africa,2630300,0.4,74.2,-73.8,tutorial undercounts (missing daily doses)
+Haiti,North America,11585003,0.4,4.5,-4.1,within 5 pp or above
+Afghanistan,Asia,41128772,0.2,46.6,-46.4,tutorial undercounts (missing daily doses)
+Central African Republic,Africa,5579148,0.2,46.6,-46.4,tutorial undercounts (missing daily doses)
+Liberia,Africa,5302690,0.2,73.6,-73.4,tutorial undercounts (missing daily doses)
+Somalia,Africa,17597508,0.2,51.0,-50.8,tutorial undercounts (missing daily doses)
+Gabon,Africa,2388997,0.1,13.0,-13.0,tutorial undercounts (missing daily doses)
+Guinea-Bissau,Africa,2105580,0.1,35.5,-35.4,tutorial undercounts (missing daily doses)
+Iraq,Asia,44496124,0.1,25.5,-25.4,tutorial undercounts (missing daily doses)
+Sierra Leone,Africa,8605723,0.1,66.0,-65.9,tutorial undercounts (missing daily doses)
+South Sudan,Africa,10913172,0.1,39.5,-39.5,tutorial undercounts (missing daily doses)
+Sudan,Africa,46874200,0.1,32.4,-32.3,tutorial undercounts (missing daily doses)
+Burundi,Africa,12889583,0.0,0.3,-0.3,within 5 pp or above
+Cameroon,Africa,27914542,0.0,13.4,-13.4,tutorial undercounts (missing daily doses)
+Congo,Africa,5970430,0.0,11.7,-11.6,tutorial undercounts (missing daily doses)
+Democratic Republic of Congo,Africa,99010216,0.0,17.2,-17.2,tutorial undercounts (missing daily doses)
+Equatorial Guinea,Africa,1674916,0.0,16.1,-16.1,tutorial undercounts (missing daily doses)
+Gambia,Africa,2705995,0.0,24.9,-24.9,tutorial undercounts (missing daily doses)
+Madagascar,Africa,29611718,0.0,9.2,-9.1,tutorial undercounts (missing daily doses)
+Myanmar,Asia,54179312,0.0,76.7,-76.7,tutorial undercounts (missing daily doses)
+Nicaragua,North America,6948395,0.0,92.2,-92.2,tutorial undercounts (missing daily doses)
