@@ -4,7 +4,13 @@
 
 Andor Varsanyi · MSc Banking and Finance · ZHAW School of Management and Law
 
+🌐 [See all my projects on my portfolio website](https://andorvarsanyi.github.io)
+
 **📊 [Open the interactive Tableau dashboard](https://public.tableau.com/app/profile/andor.varsanyi5689/viz/COVID-19_17283452139880/Dashboard)** to explore the data behind this project.
+
+[![Tableau dashboard](reports/dashboard/tableau_dashboard.png)](https://public.tableau.com/app/profile/andor.varsanyi5689/viz/COVID-19_17283452139880/Dashboard)
+
+<sub>Click the picture to open the live dashboard.</sub>
 
 SQL (CTEs, window functions, ASOF joins, GROUPING SETS) · data modelling and data-quality testing · Python (pandas, statsmodels) · regression · pytest and GitHub Actions
 
